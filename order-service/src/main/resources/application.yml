@@ -9,6 +9,12 @@ spring:
     config:
       enabled: true 
 
+clients:
+  user-service:
+    service-id: user-service
+  event-service:
+    service-id: event-service
+
 server:
   port: 8083
 
